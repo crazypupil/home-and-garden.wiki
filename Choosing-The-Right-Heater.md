@@ -1,0 +1,9 @@
+Correct positioning or installation of a heater is what makes it the right heater for a given space. Heaters can be divided into various categories on many bases like fuel type, brand name, energy efficiency, heat output, range and more. However, one easy way to pick the right heater is to have a knowledge of the space for which you need the heater. It is as much essential as the knowledge of the heater itself. If you are already familiar with space, choosing a heater becomes much easier. Keeping this in mind, [Buying guide](https://bestazy.com/best-space-heaters-for-a-large-room/) has dedicated a page to help you to choose the right heater. Here, heaters are categorized according to the type of room they are suited for. The categories are living room heaters, bedroom heaters, bathroom heaters, garage heaters, patio heaters and commercial heaters. 
+
+Living room heaters can make the most comfortable room in your house even more comfortable! Indoor fireplaces, infrared radiant heaters, portable living room heaters and baseboard heaters come under this category.
+
+Bedroom heaters give you a refreshing and relaxing warm sleep every night. Pick from a wide range of electric bedroom heaters, ceramic bedroom heaters, infrared bedroom heaters, baseboard heaters and indoor fireplaces.
+
+Bathroom heaters are perfect for topping off a great bathroom. They can make a big difference between comfort and cold, before and after baths. Browse our collection including tankless water heaters, towel warmers, wall mounted heaters, bathroom fan heaters and more.
+
+Garage heaters can turn your garage space into a comfortable workshop in cold weathers. Garage heaters, garage convection heaters, and infrared garage heaters are best suited for garages.
